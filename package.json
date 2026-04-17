@@ -1,0 +1,21 @@
+{
+  "name": "nagar-bakery",
+  "version": "1.0.0",
+  "description": "Nagar Bakery - Fresh Baked with Love",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static HTML site - no build needed'",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "bakery",
+    "static-site"
+  ],
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
